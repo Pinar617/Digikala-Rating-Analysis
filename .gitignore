@@ -1,5 +1,4 @@
 __pycache__/
-*.xlsx
 .ipynb_checkpoints/
 venv/
 .env
