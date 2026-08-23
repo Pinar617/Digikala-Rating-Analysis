@@ -351,12 +351,6 @@ jupyter notebook Digikala-Rating-Analysis.ipynb
 <i>Independent data research project exploring rating transparency in e-commerce.</i>
 
 <p align="center">
-  <a href="mailto:arshia.rezaianzadeh@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-145A32?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/arshia-rezaian-7a77aa181">
-    <img src="https://img.shields.io/badge/LinkedIn-1E8449?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
   <a href="mailto:pinar2007khvnd@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-27AE60?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
