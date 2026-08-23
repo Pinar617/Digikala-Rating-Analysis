@@ -357,6 +357,12 @@ jupyter notebook Digikala-Rating-Analysis.ipynb
   <a href="https://www.linkedin.com/in/arshia-rezaian-7a77aa181">
     <img src="https://img.shields.io/badge/LinkedIn-1E8449?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
+  <a href="mailto:pinar2007khvnd@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-27AE60?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/pinar_khvnd">
+    <img src="https://img.shields.io/badge/Instagram-2ECC71?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
 </p>
 
 </div>
