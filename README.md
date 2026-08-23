@@ -22,7 +22,7 @@
   <img src="https://img.shields.io/badge/Status-Analysis_Complete-58D68D?style=for-the-badge" />
 </p>
 
-<p align="center"><b>Authors:</b> Arshia Rezaeianzadeh · Pinar Khavandi</p>
+<p align="center"><b>Authors:</b> Pinar Khavandi · Arshia Rezaeianzadeh</p>
 
 ---
 
@@ -346,7 +346,7 @@ jupyter notebook Digikala-Rating-Analysis.ipynb
 
 ### 👤 Authors
 
-**Arshia Rezaeianzadeh** · **Pinar Khavandi**
+**Pinar Khavandi** · **Arshia Rezaeianzadeh**
 
 <i>Independent data research project exploring rating transparency in e-commerce.</i>
 
